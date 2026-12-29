@@ -36,8 +36,8 @@
       "status": "pending"
     },
     {
-      "source_title": "Piña",
-      "source_url": "https://yugipedia.com/wiki/Piña",
+      "source_title": "Pinya",
+      "source_url": "https://yugipedia.com/wiki/Pinya",
       "status": "pending"
     },
     {
@@ -62,7 +62,7 @@
     }
   ],
   "category": "Category:Archetypes",
-  "discovered_at": "2026-12-22T02:50:53.336844+00:00",
+  "discovered_at": "2026-12-29T03:57:46.054867+00:00",
   "discovered_count": 784,
   "pending_count": 12,
   "registered_count": 774,
